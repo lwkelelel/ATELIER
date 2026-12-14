@@ -1,0 +1,7 @@
+{% extends 'base.html' %}{% block content %}
+<p class="eyebrow">Менеджер · работа с отзывами</p>
+<h1 class="section-title">Модерация отзывов</h1>
+<p class="description">Проверяйте отзывы покупателей, при необходимости исправляйте текст и оценку, отвечайте клиенту, публикуйте или отклоняйте отзыв. Данные из чужих заказов покупателям недоступны.</p>
+<div class="catalog-filters"><label>Статус<select id="reviewStatusFilter"><option value="all">Все отзывы</option><option>На проверке</option><option>Опубликован</option><option>Отклонён</option></select></label></div>
+<div id="reviewList" class="records-grid"></div><p id="managerReviewStatus" role="status"></p>
+{% endblock %}

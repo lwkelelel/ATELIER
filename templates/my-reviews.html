@@ -1,0 +1,12 @@
+{% extends 'base.html' %}{% block content %}
+<p class="eyebrow">Покупатель · только собственные покупки</p>
+<h1 class="section-title">Мои отзывы</h1>
+<p class="description">Вы можете оставить отзыв на товар из своего заказа. После проверки менеджером опубликованный отзыв появится в карточке товара.</p>
+<form class="form-card" id="myReviewForm">
+<label>Товар из моего заказа<select name="purchase" id="reviewPurchase" required><option value="">Загрузка покупок...</option></select></label>
+<label>Оценка<select name="rating" required><option value="5">5 — отлично</option><option value="4">4 — хорошо</option><option value="3">3 — нормально</option><option value="2">2 — плохо</option><option value="1">1 — очень плохо</option></select></label>
+<label>Отзыв<textarea name="body" required minlength="5" maxlength="1000" placeholder="Расскажите о качестве, размере и удобстве товара"></textarea></label>
+<button class="btn" type="submit">Отправить отзыв на проверку</button>
+</form><p id="reviewBuyerStatus" role="status"></p>
+<h2>Мои отправленные отзывы</h2><div id="buyerReviews" class="records-grid"></div>
+{% endblock %}

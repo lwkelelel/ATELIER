@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ATELIER — {{title}}</title><link rel="stylesheet" href="{{url_for('static',filename='style.css',v='3.0.1')}}"></head>
+<body data-page="{{page}}"><div class="container">
+<header class="site-header"><a class="logo" href="/">ATELIER.</a><span class="header-caption">Одежда с характером · учебный прототип</span><div class="header-actions"><label class="role-toggle">Учебная учётная запись: <select id="demoIdentity"><option value="anna">Анна · покупатель</option><option value="maria">Мария · покупатель</option><option value="manager">Менеджер</option><option value="designer">Дизайнер</option><option value="warehouse">Склад</option></select></label><a href="/cart" data-roles="Покупатель" aria-label="Корзина">Корзина <span class="cart-count">0</span></a></div></header>
+<nav class="navigation" aria-label="Основное меню"><ul>
+{% for path,name,roles in [
+ ('/','Главная','Покупатель,Менеджер,Дизайнер,Склад'),
+ ('/catalog','Каталог','Покупатель'),
+ ('/cart','Корзина','Покупатель'),
+ ('/my-orders','Мои заказы','Покупатель'),
+ ('/my-reviews','Мои отзывы','Покупатель'),
+ ('/orders','Управление заказами','Менеджер'),
+ ('/approvals','Согласование моделей','Менеджер'),
+ ('/models','Модели','Дизайнер'),
+ ('/warehouse','Склад','Склад'),
+ ('/discounts','Скидки','Менеджер'),
+ ('/analytics','Аналитика','Менеджер'),
+ ('/reviews','Отзывы','Менеджер'),
+ ('/testing','Тестирование','Покупатель,Менеджер,Дизайнер,Склад')
+] %}
+{% if current_role in roles.split(',') %}<li data-roles="{{roles}}"><a href="{{path}}" {% if (path=='/' and page=='index') or (path!='/' and (page==path[1:] or (path=='/orders' and page=='order') or (path=='/models' and page=='model') or (path=='/warehouse' and page=='stock') or (path=='/catalog' and page=='product'))) %}class="active"{% endif %}>{{name}}</a></li>{% endif %}
+{% endfor %}</ul></nav>
+<main class="catalog-page" id="pageMain">{% block content %}{% endblock %}</main>
+<footer class="site-footer"><span>ATELIER · Производство и продажа одежды</span><span>ЛР №5 · версия 3.0 · роли и отзывы · учебная демонстрация</span></footer>
+</div><div class="toast" id="toast" role="status" aria-live="polite" hidden></div><script src="{{url_for('static',filename='script.js',v='3.0.1')}}" defer></script></body></html>

@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+node_modules/
+logs/
+results/
+lab7-results*/
+*.sqlite3
+*.jsonl
+*.zip

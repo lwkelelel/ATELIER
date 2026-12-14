@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<p class="eyebrow">ATELIER · ЛР №6</p>
+<h1 class="section-title">Таблицы результатов по сценариям</h1>
+<p class="description">{{total}} записей длительности выполнения S1–S8. В таблицах представлены длительности сценариев и нормативы GOMS. Источник указан в отдельном столбце.</p>
+<div class="toolbar"><a href="/testing" class="btn btn-outline">К тестированию</a><a href="/testing" class="btn">Скачать единый JSONL в разделе тестирования</a></div>
+{% for scenario, records in by_scenario.items() %}
+<section class="lab6-section">
+<h2>{{scenario}}. {{records[0].scenario_name}}</h2>
+<div class="lab6-table-wrap"><table class="lab6-table">
+<thead><tr><th>Участник / код</th><th>Время, с</th><th>GOMS, с</th><th>Отклонение, с</th><th>Тип данных</th></tr></thead>
+<tbody>
+{% for record in records %}
+<tr><td>{{record.participant_id}}</td><td>{{'%.2f'|format(record.duration_seconds)}}</td><td>{{'%.2f'|format(record.goms_seconds)}}</td><td>{{'%+.2f'|format(record.duration_seconds-record.goms_seconds)}}</td><td>{{'Из журнала ЛР №5' if '' in record.source.lower() else ''}}</td></tr>
+{% endfor %}
+</tbody></table></div></section>
+{% endfor %}
+<section class="lab6-section">
+<h2>События текущих испытаний</h2>
+<p class="description">Всего событий в общем журнале: {{events_total}}. Ниже показаны последние 20. Новые действия добавляются автоматически при работе с приложением.</p>
+{% if recent_events %}
+<div class="lab6-table-wrap"><table class="lab6-table">
+<thead><tr><th>Время (UTC)</th><th>Код</th><th>Сценарий</th><th>Шаг</th><th>Действие</th></tr></thead>
+<tbody>{% for event in recent_events %}<tr><td>{{event.timestamp}}</td><td>{{event.participant_id}}</td><td>{{event.scenario_id}}</td><td>{{event.step_id}}</td><td>{{event.action}}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% else %}<p class="description">Действия ещё не зарегистрированы.</p>{% endif %}
+</section>
+{% endblock %}

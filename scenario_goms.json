@@ -1,0 +1,240 @@
+{
+  "S1": {
+    "role": "Покупатель",
+    "steps": [
+      {
+        "description": "Открыть каталог и найти летнее платье",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Размер S и цена до 5000 ₽",
+        "clicks": 3,
+        "characters": 0,
+        "scrolls": 4
+      },
+      {
+        "description": "Открыть карточку",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Добавить в корзину",
+        "clicks": 3,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Оформить заказ: контактные данные и оплата (демо)",
+        "clicks": 3,
+        "characters": 55,
+        "scrolls": 0
+      }
+    ]
+  },
+  "S2": {
+    "role": "Менеджер",
+    "steps": [
+      {
+        "description": "Открыть заказы",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Открыть заказ",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Проверить остатки",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Установить статус Комплектация",
+        "clicks": 3,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Распечатать лист сборки",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      }
+    ]
+  },
+  "S3": {
+    "role": "Дизайнер",
+    "steps": [
+      {
+        "description": "Открыть модели",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Открыть форму",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Ввести свойства модели",
+        "clicks": 5,
+        "characters": 75,
+        "scrolls": 0
+      },
+      {
+        "description": "Выбрать эскиз и 3D файлы",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Сохранить черновик",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Отправить на согласование",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      }
+    ]
+  },
+  "S4": {
+    "role": "Склад",
+    "steps": [
+      {
+        "description": "Открыть остатки",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Открыть карточку P001",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Сверить количества",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Указать фактическое количество и причину",
+        "clicks": 3,
+        "characters": 4,
+        "scrolls": 0
+      },
+      {
+        "description": "Подтвердить инвентаризацию",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      }
+    ]
+  },
+  "S5": {
+    "role": "Менеджер",
+    "steps": [
+      {
+        "description": "Открыть скидки",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Создать VIP15",
+        "clicks": 3,
+        "characters": 5,
+        "scrolls": 0
+      },
+      {
+        "description": "Применить VIP15 к заказу",
+        "clicks": 4,
+        "characters": 0,
+        "scrolls": 0
+      }
+    ]
+  },
+  "S6": {
+    "role": "Покупатель",
+    "steps": [
+      {
+        "description": "Открыть заказ",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Ввести причину возврата",
+        "clicks": 2,
+        "characters": 22,
+        "scrolls": 0
+      },
+      {
+        "description": "Создать возврат",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      }
+    ]
+  },
+  "S7": {
+    "role": "Склад",
+    "steps": [
+      {
+        "description": "Открыть карточку склада",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Списание 5 единиц",
+        "clicks": 3,
+        "characters": 2,
+        "scrolls": 0
+      },
+      {
+        "description": "Причина и акт",
+        "clicks": 2,
+        "characters": 22,
+        "scrolls": 0
+      }
+    ]
+  },
+  "S8": {
+    "role": "Менеджер",
+    "steps": [
+      {
+        "description": "Открыть отзывы",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Проверить отзыв и покупку",
+        "clicks": 2,
+        "characters": 0,
+        "scrolls": 0
+      },
+      {
+        "description": "Написать ответ, опубликовать",
+        "clicks": 3,
+        "characters": 32,
+        "scrolls": 0
+      }
+    ]
+  }
+}
